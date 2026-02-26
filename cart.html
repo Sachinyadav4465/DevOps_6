@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Cart | SHOP.CO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-white text-gray-800 font-sans">
+    <!-- Header -->
+    <div class="bg-black text-white text-sm text-center py-2">
+      Sign up and get 20% off your first order.
+      <a href="#" class="underline">Sign Up Now</a>
+    </div>
+
+    <!-- Navbar -->
+    <div class="flex justify-between items-center px-6 py-4 border-b">
+      <h1 class="text-xl font-bold">SHOP.CO</h1>
+      <nav class="hidden md:flex gap-6 text-gray-600">
+        <a href="#">Shop</a>
+        <a href="#">On Sale</a>
+        <a href="#">New Arrivals</a>
+        <a href="#">Brands</a>
+      </nav>
+      <div class="flex gap-4 items-center">
+        <input
+          type="text"
+          placeholder="Search for products..."
+          class="border px-3 py-1 rounded-md"
+        />
+        <svg
+          class="w-5 h-5 text-gray-600"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M3 3h2l.4 2M7 13h14l-1.35 6.77a1 1 0 01-.98.73H7a1 1 0 01-1-1V6H3"
+          />
+        </svg>
+        <svg
+          class="w-5 h-5 text-gray-600"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4 8 5.79 8 8s1.79 4 4 4zM4 20v-1c0-2.21 3.58-4 8-4s8 1.79 8 4v1H4z"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="px-6 mt-4 text-sm text-gray-500">Home / Cart</div>
+
+    <!-- Cart Section -->
+    <div class="px-6 py-10 grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Cart Items -->
+      <div class="lg:col-span-2">
+        <h2 class="text-2xl font-bold mb-4">YOUR CART</h2>
+
+        <div class="space-y-4">
+          <!-- Product Card -->
+          <div class="flex items-center justify-between border rounded-xl p-4">
+            <div class="flex items-center gap-4">
+              <img
+                src="./assets/image 11.png"
+                alt="Gradient T-shirt"
+                class="w-20 rounded-xl"
+              />
+              <div>
+                <h3 class="font-bold">Gradient Graphic T-shirt</h3>
+                <p class="text-sm text-gray-500">Size: Large</p>
+                <p class="text-sm text-gray-500">Color: White</p>
+                <p class="font-bold mt-1">$145</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <button onclick="decrement(this)" class="border px-2 rounded">
+                -
+              </button>
+              <span class="quantity">1</span>
+              <button onclick="increment(this)" class="border px-2 rounded">
+                +
+              </button>
+              <button class="text-red-500 text-xl">×</button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="flex items-center justify-between border rounded-xl p-4">
+            <div class="flex items-center gap-4">
+              <img
+                src="./assets/Frame 34.png"
+                alt="Checkered Shirt"
+                class="w-20 rounded-xl"
+              />
+              <div>
+                <h3 class="font-bold">Checkered Shirt</h3>
+                <p class="text-sm text-gray-500">Size: Medium</p>
+                <p class="text-sm text-gray-500">Color: Red</p>
+                <p class="font-bold mt-1">$180</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <button onclick="decrement(this)" class="border px-2 rounded">
+                -
+              </button>
+              <span class="quantity">1</span>
+              <button onclick="increment(this)" class="border px-2 rounded">
+                +
+              </button>
+              <button class="text-red-500 text-xl">×</button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="flex items-center justify-between border rounded-xl p-4">
+            <div class="flex items-center gap-4">
+              <img
+                src="./assets/Frame 38 (1).png"
+                alt="Skinny Fit Jeans"
+                class="w-20 rounded-xl"
+              />
+              <div>
+                <h3 class="font-bold">Skinny Fit Jeans</h3>
+                <p class="text-sm text-gray-500">Size: Large</p>
+                <p class="text-sm text-gray-500">Color: Blue</p>
+                <p class="font-bold mt-1">$240</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <button onclick="decrement(this)" class="border px-2 rounded">
+                -
+              </button>
+              <span class="quantity">1</span>
+              <button onclick="increment(this)" class="border px-2 rounded">
+                +
+              </button>
+              <button class="text-red-500 text-xl">×</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="border rounded-xl p-6">
+        <h2 class="text-lg font-bold mb-4">Order Summary</h2>
+        <div class="flex justify-between mb-2">
+          <span>Subtotal</span><span>$565</span>
+        </div>
+        <div class="flex justify-between mb-2 text-red-500">
+          <span>Discount (20%)</span><span>-$113</span>
+        </div>
+        <div class="flex justify-between mb-2">
+          <span>Delivery Fee</span><span>$15</span>
+        </div>
+        <div class="border-t my-2"></div>
+        <div class="flex justify-between font-bold text-lg mb-4">
+          <span>Total</span><span>$467</span>
+        </div>
+        <div class="flex mb-3">
+          <input
+            type="text"
+            placeholder="Add promo code"
+            class="w-full border px-3 py-2 rounded-l"
+          />
+          <button class="bg-black text-white px-4 py-2 rounded-r">Apply</button>
+        </div>
+        <button class="w-full bg-black text-white py-3 rounded-lg font-bold">
+          Go to Checkout →
+        </button>
+      </div>
+    </div>
+    <!-- Newsletter Section -->
+    <section
+      class="bg-black text-white mt-24 rounded-2xl px-6 py-10 md:px-16 md:py-14 mx-4 md:mx-16"
+    >
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <h3
+          class="text-xl md:text-3xl font-extrabold text-center md:text-left leading-snug uppercase"
+        >
+          Stay Up To Date About <br class="hidden md:block" />
+          Our Latest Offers
+        </h3>
+
+        <div class="w-full md:w-1/2 flex flex-col gap-4">
+          <input
+            type="email"
+            placeholder="Enter your email address"
+            class="rounded-full px-6 py-3 text-black w-full focus:outline-none text-sm"
+          />
+          <button
+            class="bg-white text-black font-semibold px-6 py-3 rounded-full hover:bg-gray-100 transition w-full text-sm"
+          >
+            Subscribe to Newsletter
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-24 text-gray-700 px-6 md:px-16 pb-16">
+      <div
+        class="grid grid-cols-2 md:grid-cols-6 gap-8 text-sm border-b border-gray-200 pb-10"
+      >
+        <!-- Brand -->
+        <div class="col-span-2 md:col-span-2">
+          <h4 class="font-extrabold text-black text-xl mb-4">SHOP.CO</h4>
+          <p class="mb-6 text-gray-600 text-sm leading-relaxed">
+            We have clothes that suit your style and which you’re proud to wear.
+            From women to men.
+          </p>
+          <div class="flex gap-3">
+            <img
+              src="https://img.icons8.com/ios-filled/20/000000/facebook-new.png"
+              alt="Facebook"
+            />
+            <img
+              src="https://img.icons8.com/ios-filled/20/000000/twitter.png"
+              alt="Twitter"
+            />
+            <img
+              src="https://img.icons8.com/ios-filled/20/000000/instagram-new.png"
+              alt="Instagram"
+            />
+          </div>
+        </div>
+
+        <!-- Company -->
+        <div>
+          <h5 class="font-semibold text-black mb-3">Company</h5>
+          <ul class="space-y-2 text-gray-600">
+            <li>About</li>
+            <li>Features</li>
+            <li>Works</li>
+            <li>Career</li>
+          </ul>
+        </div>
+
+        <!-- Help -->
+        <div>
+          <h5 class="font-semibold text-black mb-3">Help</h5>
+          <ul class="space-y-2 text-gray-600">
+            <li>Customer Support</li>
+            <li>Delivery Details</li>
+            <li>Terms & Conditions</li>
+            <li>Privacy Policy</li>
+          </ul>
+        </div>
+
+        <!-- FAQ -->
+        <div>
+          <h5 class="font-semibold text-black mb-3">FAQ</h5>
+          <ul class="space-y-2 text-gray-600">
+            <li>Account</li>
+            <li>Manage Deliveries</li>
+            <li>Orders</li>
+            <li>Payments</li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div>
+          <h5 class="font-semibold text-black mb-3">Resources</h5>
+          <ul class="space-y-2 text-gray-600">
+            <li>Free eBooks</li>
+            <li>Development Tutorial</li>
+            <li>How to - Blog</li>
+            <li>Youtube Playlist</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div
+        class="flex flex-col md:flex-row justify-between items-center pt-6 text-xs text-gray-500 gap-4"
+      >
+        <p>Shop.co © 2000-2023. All Rights Reserved</p>
+        <div class="flex gap-3">
+          <img
+            src="https://img.icons8.com/color/36/visa.png"
+            alt="Visa"
+            class="h-6"
+          />
+          <img
+            src="https://img.icons8.com/color/36/mastercard-logo.png"
+            alt="MasterCard"
+            class="h-6"
+          />
+          <img
+            src="https://img.icons8.com/color/36/paypal.png"
+            alt="Paypal"
+            class="h-6"
+          />
+          <img
+            src="https://img.icons8.com/color/36/apple-pay.png"
+            alt="Apple Pay"
+            class="h-6"
+          />
+          <img
+            src="https://img.icons8.com/color/36/google-pay.png"
+            alt="Google Pay"
+            class="h-6"
+          />
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS for Quantity -->
+    <script>
+      function increment(btn) {
+        const span = btn.previousElementSibling;
+        span.textContent = parseInt(span.textContent) + 1;
+      }
+
+      function decrement(btn) {
+        const span = btn.nextElementSibling;
+        let count = parseInt(span.textContent);
+        if (count > 1) span.textContent = count - 1;
+      }
+    </script>
+  </body>
+</html>
